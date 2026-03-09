@@ -1,3 +1,5 @@
+# NOTICE: This is a reupload of a removed repository. The original repository can be found [here (now a 404)](https://github.com/datajake1999/OpenCRS).
+
 # OpenCRS
 The successor to the [original Forecast-Gen](https://github.com/Zeexel/forecast-gen), which is now heavily outdated as the U.S. National Weather Service has since done a ton of reworking to their API.
 
@@ -10,12 +12,12 @@ The program is currently in early development, but releases can be found [here.]
 # TTS Support
 OpenCRS better supports Text-to-speech use with the output of the python scripts. By default, DECTalk is included with the software, and is easily used cross-platform using WINE.
 
-As opposed to the previous iteration of ["Basic TTS support"](https://github.com/Zeexel/forecast-gen/commit/661d80aef6c1d966ac3b0229d939db314f8034ee) (which was awful in the last iteration), V2 introduces a basic JSON file that configures not only the zones, stations, as well as the priority zones for emergency alerts & warnings, configures text-to-speech. 
+As opposed to the previous iteration of ["Basic TTS support"](https://github.com/Zeexel/forecast-gen/commit/661d80aef6c1d966ac3b0229d939db314f8034ee) (which was awful in the last iteration), V2 introduces a basic JSON file that configures not only the zones, stations, as well as the priority zones for emergency alerts & warnings, configures text-to-speech.
 
 In order to enable TTS, simple go into ``settings.json`` and scroll down to ``"TTS"``. You can then enable TTS by setting the ``"enable"`` variable to true.
 
 ### DECTalk
-[DECTalk](https://en.wikipedia.org/wiki/DECtalk) comes pre-included with the software, and is the default option for the ``"engine"`` variable. 
+[DECTalk](https://en.wikipedia.org/wiki/DECtalk) comes pre-included with the software, and is the default option for the ``"engine"`` variable.
 
 This should be the base DECTalk settings in an unedited settings file:
 
@@ -53,7 +55,7 @@ This should be the base Balcon settings in an unedited settings file:
 
 Unlike DECTalk, balcon is quite simple, so I don't need to make a more in-depth guide for it, so here's what everything does:
 
-* ``"voice"`` is the voice that Balcon will use when reading the output.txt file. 
+* ``"voice"`` is the voice that Balcon will use when reading the output.txt file.
   It's very important that the voice given to Balcon is the same voice that your computer uses when trying to use it itself. If you're not sure what the full name of your voice is, you can do ``.\balcon.exe -l`` or ``wine balcon.exe -l`` to get a list of the voices installed on your system.
 
 * ``"dictionary-path"`` is the directory to a custom dictionary file.
