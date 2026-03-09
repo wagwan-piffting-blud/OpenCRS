@@ -1,0 +1,45 @@
+{
+  "loglevel": "DEBUG",
+
+  "OpenCRSsettings": {
+    "system": "imperial",
+    "apihandler": "noaa"
+  },
+
+  "NWSsettings": {
+    "ForecastOffice": "vef",
+    "Zones": [
+      "AZZ003",
+      "CAZ071",
+      "DCZ001"
+    ],
+    "PriorityZones": [
+      "Unimplemented"
+    ],
+    "ObservationZones": [
+      "KIFP",
+      "KEED",
+      "QMBA3",
+      "TCRA3"
+    ]
+  },
+
+  "TTS": {
+    "enabled": false,
+    "engine": "balcon",
+
+    "dectalk": {
+      "voice": "np",
+      "rate": 250,
+      "phonemes": false
+    },
+
+    "balcon": {
+      "download_here": "http://www.cross-plus-a.com/bconsole.htm",
+      "voice": "ScanSoft Tom_Full_22kHz",
+      "dictionary-path": "pronunciationfix.dic",
+      "volume": 25,
+      "speed": 125
+    }
+  }
+}
